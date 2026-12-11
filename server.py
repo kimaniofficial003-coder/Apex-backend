@@ -120,7 +120,10 @@ def get_daraja_token():
     resp.raise_for_status()
     return resp.json().get("access_token")
 
-
+@app.route("/")
+def index():
+return 'OK', 200
+    
 @app.post("/api/mpesa/stk-push")
 def stk_push():
     body = request.get_json(silent=True) or {}
