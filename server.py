@@ -50,12 +50,6 @@ def init_db():
 
 init_db()
 
-
-@app.get("/")
-def index():
-    return send_from_directory("static", "index.html")
-
-
 @app.get("/api/health")
 def health():
     return jsonify({"ok": True, "server_time": int(time.time() * 1000)})
