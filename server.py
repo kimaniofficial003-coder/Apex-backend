@@ -122,7 +122,7 @@ def get_daraja_token():
 
 @app.route("/")
 def index():
-return 'OK', 200
+    return 'OK', 200
     
 @app.post("/api/mpesa/stk-push")
 def stk_push():
